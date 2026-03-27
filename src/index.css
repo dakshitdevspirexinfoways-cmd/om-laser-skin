@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+ 
+
+:root {
+  --primary-dark: #2D2E32; /* Signboard Dark Gray */
+  --accent-purple: #7D5A94; /* Interior Purple */
+  --text-main: #f3f4f6;
+  --bg-glass: rgba(45, 46, 50, 0.8); /* Glassmorphism effect */
+}
+
+.font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+}
